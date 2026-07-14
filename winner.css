@@ -1,0 +1,485 @@
+/* ==========================
+   GLOBAL
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:16px;
+    overflow-x:hidden;
+    overflow-y:auto;
+    background:url("ChatGPT Image Jul 3, 2026, 08_08_00 PM.png") center/cover no-repeat;
+}
+
+/* ==========================
+   CONFETTI
+========================== */
+.confetti-container{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    pointer-events:none;
+    overflow:hidden;
+    z-index:999;
+}
+
+.confetti{
+    position:absolute;
+    width:10px;
+    height:18px;
+    border-radius:2px;
+    animation:fall 4s linear forwards;
+}
+
+@keyframes fall{
+    0%{
+        transform:translateY(-50px) rotate(0deg);
+        opacity:1;
+    }
+
+    100%{
+        transform:translateY(110vh) rotate(720deg);
+        opacity:0;
+    }
+}
+
+.confetti{
+    position:fixed;
+    inset:0;
+    pointer-events:none;
+    opacity:.35;
+
+    background-image:
+    radial-gradient(circle,#FFD700 2px,transparent 2px),
+    radial-gradient(circle,#00E5FF 2px,transparent 2px),
+    radial-gradient(circle,#FF4D6D 2px,transparent 2px),
+    radial-gradient(circle,#32FF7E 2px,transparent 2px);
+
+    background-size:90px 90px;
+
+    animation:confetti 12s linear infinite;
+}
+
+@keyframes confetti{
+
+    from{
+        background-position:0 -100vh;
+    }
+
+    to{
+        background-position:0 100vh;
+    }
+
+}
+
+/* ==========================
+   WINNER CARD
+========================== */
+
+.winner-card{
+
+    
+
+    width:min(100%,420px);
+    padding:clamp(18px,4vw,30px);
+    border-radius:28px;
+
+
+    text-align:center;
+
+    background:rgba(18,20,75,.55);
+
+    backdrop-filter:blur(12px);
+
+    box-shadow:0 12px 35px rgba(0,0,0,.45);
+
+    position:relative;
+
+    animation:popup .6s ease;
+}
+
+@keyframes popup{
+
+    from{
+        transform:scale(.8);
+        opacity:0;
+    }
+
+    to{
+        transform:scale(1);
+        opacity:1;
+    }
+
+}
+
+/* ==========================
+   WINNER RIBBON
+========================== */
+
+.winner-ribbon{
+
+    display:inline-block;
+
+    padding:12px 28px;
+
+    border-radius:35px;
+
+    background:linear-gradient(to right,#00C853,#69F0AE);
+
+    color:white;
+
+    font-size:20px;
+
+    font-weight:bold;
+
+    margin-bottom:25px;
+
+    box-shadow:0 0 20px rgba(0,255,120,.35);
+}
+
+/* ==========================
+   TROPHY
+========================== */
+
+.trophy{
+
+    font-size:clamp(60px,18vw,90px);
+
+    /* font-size:90px; */
+
+    margin-bottom:20px;
+
+    animation:float 2s ease-in-out infinite;
+
+    filter:drop-shadow(0 0 20px gold);
+}
+
+@keyframes float{
+
+    0%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(-12px);
+    }
+
+    100%{
+        transform:translateY(0);
+    }
+
+}
+
+/* ==========================
+   TITLE
+========================== */
+
+.winner-card h1{
+
+    color:white;
+
+    /* font-size:38px; */
+
+    margin-bottom:10px;
+
+
+    font-size:clamp(26px,6vw,38px);
+    margin-bottom:10px;
+}
+
+.subtitle{
+
+    color:#ddd;
+
+    font-size:17px;
+
+    margin-bottom:30px;
+}
+
+/* ==========================
+   NUMBER CARD
+========================== */
+
+.number-card{
+
+    background:linear-gradient(to bottom,#0F8C54,#046B3A);
+
+    border:2px solid #69F0AE;
+
+    border-radius:20px;
+
+    padding:22px;
+
+    margin-bottom:30px;
+
+    box-shadow:0 0 20px rgba(0,255,120,.2);
+}
+
+.number-card p{
+
+    color:white;
+
+    font-size:18px;
+
+    margin-bottom:12px;
+}
+
+.number-card h2{
+
+    color:#FFD700;
+
+    /* font-size:60px;
+
+    font-weight:bold; */
+    
+    font-size:clamp(40px,12vw,60px);
+    font-weight:bold;
+}
+
+
+/* ==========================
+   STATS
+========================== */
+
+.stats{
+
+    display:flex;
+
+    gap:10px;
+
+    margin-bottom:30px;
+}
+
+.stat-box{
+
+    flex:1;
+
+    background:rgba(255,255,255,.08);
+
+    padding:15px;
+
+    border-radius:18px;
+
+    text-align:center;
+}
+
+.stat-box i{
+
+    color:#FFD700;
+
+    font-size:26px;
+
+    margin-bottom:10px;
+}
+
+.stat-box p{
+
+    color:#ddd;
+
+    font-size:15px;
+
+    margin-bottom:8px;
+}
+
+.stat-box h3{
+
+    color:white;
+
+    font-size:24px;
+}
+
+/* ==========================
+   BUTTONS
+========================== */
+
+/* ==========================
+   BUTTONS
+========================== */
+
+.buttons{
+
+    display:flex;
+
+    gap:15px;
+
+    margin-top:20px;
+}
+
+.buttons button{
+
+   
+    min-height:55px;
+    padding:16px;
+    font-size:clamp(16px,4vw,22px);
+
+    flex:1;
+
+    /* padding:18px 20px;
+
+    min-height:65px; */
+
+    border:none;
+
+    border-radius:18px;
+
+    color:white;
+
+    /* font-size:25px; */
+
+    font-weight:700;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:10px;
+}
+
+.play-btn{
+
+    background:linear-gradient(to right,#00C853,#69F0AE);
+}
+
+.home-btn{
+
+    background:linear-gradient(to right,#4A6CFF,#9C27FF);
+}
+
+.buttons button:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 8px 18px rgba(0,0,0,.35);
+}
+
+.play-btn{
+
+    background:linear-gradient(to right,#00C853,#69F0AE);
+}
+
+.home-btn{
+
+    background:linear-gradient(to right,#4A6CFF,#9C27FF);
+}
+
+.buttons button:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:0 8px 18px rgba(0,0,0,.3);
+}
+
+/* ==========================
+   MOBILE
+========================== */
+
+@media (max-width:480px){
+
+    body{
+        padding:12px;
+    }
+
+    .winner-card{
+        padding:18px;
+        border-radius:20px;
+    }
+
+    .winner-ribbon{
+        font-size:15px;
+        padding:10px 18px;
+    }
+
+    .trophy{
+        font-size:65px;
+        margin-bottom:15px;
+    }
+
+    .winner-card h1{
+        font-size:26px;
+    }
+
+    .subtitle{
+        font-size:14px;
+        margin-bottom:20px;
+    }
+
+    .number-card{
+        padding:16px;
+        margin-bottom:20px;
+    }
+
+    .number-card p{
+        font-size:15px;
+    }
+
+    .number-card h2{
+        font-size:42px;
+    }
+
+    .stats{
+        
+        gap:12px;
+    }
+
+    .stat-box{
+        padding:12px;
+    }
+
+    .stat-box i{
+        font-size:22px;
+    }
+
+    .stat-box p{
+        font-size:14px;
+    }
+
+    .stat-box h3{
+        font-size:20px;
+    }
+
+    .buttons{
+        flex-direction:column;
+        gap:12px;
+    }
+
+    .buttons button{
+        width:100%;
+        min-height:55px;
+        font-size:18px;
+    }
+}
+@media (max-width:360px){
+
+    .winner-card h1{
+        font-size:22px;
+    }
+
+    .number-card h2{
+        font-size:36px;
+    }
+
+    .trophy{
+        font-size:55px;
+    }
+
+    .buttons button{
+        font-size:16px;
+    }
+}

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Over</title>
+
+    <link rel="stylesheet" href="lose.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <div class="gameover-card">
+
+        <!-- Ribbon -->
+        <div class="ribbon">
+            GAME OVER
+        </div>
+
+        <!-- Heading -->
+        <h1>Better Luck<br>Next Time!</h1>
+
+        <p class="subtitle">The number was</p>
+
+        <!-- Correct Number -->
+        <div class="number" id="correctNumber">
+            92
+        </div>
+
+        <!-- Emoji -->
+        <div class="emoji">
+            😢
+        </div>
+
+        <!-- Stats -->
+        <div class="stats">
+
+            <div class="stat-box">
+                <p>Attempts</p>
+                <h3 id="attemptsUsed">6</h3>
+            </div>
+
+            <div class="stat-box">
+                <p>Time Taken</p>
+                <h3 id="timeTaken">02:10</h3>
+            </div>
+
+        </div>
+
+        <!-- Buttons -->
+        <div class="buttons">
+
+            <button class="retry-btn" onclick="window.location.href='difficulty.html'">
+                <i class="fa-solid fa-rotate-right"></i>
+                TRY AGAIN
+            </button>
+
+            <button class="level-btn" onclick="window.location.href='index.html'">
+                <i class="fa-solid fa-layer-group"></i>
+                HOME
+            </button>
+
+        </div>
+
+    </div>
+    <script type="module" src="lose.js"></script>
+    <script src="audio.js"></script>
+    <!-- <script src="internet.js"></script> -->
+</body>
+</html>

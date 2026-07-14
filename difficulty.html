@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>difficulty level</title>
+    <link rel="stylesheet" href="difficulty.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+<body>
+    <header>
+        <div id="hero" >
+            
+            <a href="index.html" id="back">⬅️</a>
+            <b id="choose">CHOOSE DIFFICULTY</b>
+            <p id="diff">Select your level and start guessing !</p>
+
+            <div class="levels">
+
+    <!-- EASY -->
+
+   <div class="level easy" data-page="easy.html">
+        <div class="left">
+            
+
+            <a class="details" href="easy.html">
+                <h2> 🟢EASY</h2>
+                <p>Range: <span>1 - 50</span></p>
+                <p>Attempts: <span>8</span></p>
+            </a>
+        </div>
+
+        <div class="target">🎯</div>
+    </div>
+
+    <!-- MEDIUM -->
+    <div class="level medium" data-page="medium.html">
+        <div class="left">
+
+
+            <div class="details">
+                <h2>😐 MEDIUM</h2>
+                <p>Range: <span>1 - 100</span></p>
+                <p>Attempts: <span>7</span></p>
+            </div>
+        </div>
+
+        <div class="target">🎯</div>
+    </div>
+
+    <!-- HARD -->
+   <div class="level hard" data-page="hard.html">
+        <div class="left">
+            
+
+            <div class="details">
+                <h2>😡 HARD</h2>
+                <p>Range: <span>1 - 500</span></p>
+                <p>Attempts: <span>5</span></p>
+            </div>
+        </div>
+
+        <div class="target">🎯</div>
+    </div>
+
+</div>
+
+        </div>
+    </header>
+    <script src="audio.js"></script>
+</body>
+</html>

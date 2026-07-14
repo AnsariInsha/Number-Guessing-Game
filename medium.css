@@ -1,0 +1,433 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+/* =========================
+   BODY (RESPONSIVE BASE)
+========================= */
+body{
+    min-height:100vh;
+    margin:0;
+
+    display:flex;
+    justify-content:center;
+    align-items:flex-start;
+
+    padding:90px 16px 20px;
+
+    background:url("ChatGPT Image Jul 3, 2026, 08_08_00 PM.png") center/cover no-repeat;
+}
+
+/* =========================
+   CONTAINER
+========================= */
+.container{
+
+    width:100%;
+    max-width:430px;
+
+    padding:25px;
+
+    border-radius:25px;
+
+    background:rgba(22,18,75,.45);
+
+    backdrop-filter:blur(10px);
+
+    box-shadow:0 10px 30px rgba(0,0,0,.4);
+
+}
+
+/* =========================
+   TOP BAR (FIXED NAVBAR)
+========================= */
+.top-bar{
+
+    position:fixed;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:70px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:0 18px;
+
+    z-index:1000;
+
+    backdrop-filter:blur(10px);
+
+}
+
+/* Difficulty badge */
+.difficulty{
+    background:linear-gradient(to right,#ff9800,#ffd54f);
+    color:white;
+    font-weight:bold;
+    padding:15px 30px;
+    border-radius:30px;
+    font-size:19px;
+    white-space:nowrap;
+    margin-left: 60px;
+    margin-top: 25px;
+}
+
+/* Icons */
+.icons{
+    display:flex;
+    gap:16px;
+    color:white;
+    font-size:30px;
+    margin-top: 25px;
+
+}
+
+/* =========================
+   STATS
+========================= */
+.stats{
+    display:flex;
+    flex-wrap:nowrap;   /* forces same line */
+    gap:15px;
+    margin-bottom:30px;
+}
+
+.card{
+    flex:1;             /* equal width */
+    min-width:0;        /* prevents overflow issues */
+
+    background:rgba(255,255,255,.08);
+    padding:20px;
+    border-radius:18px;
+
+    text-align:center;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+}
+
+.card p{
+    color:#ddd;
+    margin-bottom:10px;
+    font-size:14px;
+}
+
+.card h2{
+    color:white;
+    font-size:26px;
+}
+
+/* =========================
+   INSTRUCTION
+========================= */
+.instruction{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.instruction p{
+    color:white;
+    font-size:16px;
+}
+
+.instruction h1{
+    color:#FFD700;
+    margin-top:10px;
+    font-size:42px;
+}
+
+/* =========================
+   INPUT
+========================= */
+.input-box{
+    margin-bottom:20px;
+}
+
+.input-box input{
+    width:100%;
+    height:60px;
+
+    border:none;
+    outline:none;
+
+    border-radius:18px;
+
+    text-align:center;
+    font-size:28px;
+
+    background:rgba(255,255,255,.12);
+    color:white;
+}
+
+.input-box input::placeholder{
+    color:#ddd;
+    font-size:16px;
+}
+
+/* =========================
+   BUTTON
+========================= */
+.guess-btn{
+    width:100%;
+    height:60px;
+
+    border:none;
+    border-radius:18px;
+
+    background:linear-gradient(to right,#2d6dff,#8d2fff);
+
+    color:white;
+    font-size:24px;
+    font-weight:bold;
+
+    cursor:pointer;
+    transition:.3s;
+}
+
+.guess-btn:hover{
+    transform:scale(1.03);
+}
+
+/* =========================
+   HINT CARD
+========================= */
+#hint-card{
+    margin-top:25px;
+    background:rgba(255,255,255,.08);
+    border-radius:20px;
+    padding:20px;
+    text-align:center;
+}
+
+.hide{
+    display:none;
+}
+
+.show{
+    display:block;
+}
+#hint-emoji{
+    font-size:55px;
+}
+
+#hint-title{
+    color:#00e5ff;
+    margin:15px 0;
+    font-size:28px;
+}
+
+#hint-message{
+    color:white;
+    margin-bottom:15px;
+}
+
+.hint-box{
+    background:rgba(255,255,255,.08);
+    border-radius:15px;
+    padding:15px;
+    color:white;
+}
+
+#hint-text{
+    color:#FFD700;
+}
+
+/* =========================
+   ERROR MESSAGE
+========================= */
+
+.error-message{
+    min-height:24px;
+    margin:10px 0;
+
+    color:#ff6b6b;
+    font-size:16px;
+    font-weight:bold;
+    text-align:center;
+
+    opacity:0;
+    transform:translateY(-10px);
+    transition:all .3s ease;
+}
+
+.error-message.show{
+    opacity:1;
+    transform:translateY(0);
+}
+#back{
+
+    position: absolute;
+    top: 25px;
+    left: 20px;
+    font-size: 28px;
+    color: white;
+    text-decoration: none;
+    z-index: 100;
+
+    color: white;
+    text-shadow: 0 0 5px white,
+                 0 0 10px #7c4dff,
+                 0 0 20px #7c4dff;
+
+}
+#back{
+
+    font-size:28px;
+
+    color:white;
+
+    text-decoration:none;
+
+    text-shadow:
+    0 0 5px white,
+    0 0 10px #7c4dff,
+    0 0 20px #7c4dff;
+
+}
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 768px){
+
+    .container{
+        max-width:500px;
+    }
+
+    .instruction h1{
+        font-size:38px;
+    }
+
+    .card h2{
+        font-size:24px;
+    }
+}
+
+
+
+@media (max-width:480px){
+
+    body{
+
+        padding:80px 12px 15px;
+
+    }
+
+    .container{
+
+        padding:18px;
+
+    }
+
+    .difficulty{
+
+        font-size:14px;
+
+        padding:8px 16px;
+
+    }
+
+    .icons{
+
+        font-size:20px;
+
+        gap:12px;
+
+    }
+
+    .card{
+
+        padding:15px;
+
+    }
+
+    .card p{
+
+        font-size:13px;
+
+    }
+
+    .card h2{
+
+        font-size:20px;
+
+    }
+
+    .instruction p{
+
+        font-size:15px;
+
+    }
+
+    .instruction h1{
+
+        font-size:32px;
+
+    }
+
+    .input-box input{
+
+        height:55px;
+
+        font-size:24px;
+
+    }
+
+    .guess-btn{
+
+        height:55px;
+
+        font-size:20px;
+
+    }
+
+    #hint-title{
+
+        font-size:24px;
+
+    }
+
+    #hint-emoji{
+
+        font-size:45px;
+
+    }
+
+}
+@media (max-width:360px){
+
+    .difficulty{
+
+        font-size:12px;
+
+        padding:6px 12px;
+
+    }
+
+    .icons{
+
+        font-size:18px;
+
+    }
+
+    .instruction h1{
+
+        font-size:28px;
+
+    }
+
+    .card h2{
+
+        font-size:18px;
+
+    }
+
+}

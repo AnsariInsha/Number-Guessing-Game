@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Winner</title>
+
+    <link rel="stylesheet" href="winner.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+    <div class="confetti-container"></div>
+    <!-- Confetti Background -->
+    <div class="confetti"></div>
+
+    <!-- Winner Card -->
+    <div class="winner-card">
+
+        <!-- Winner Badge -->
+        <div class="winner-ribbon">
+            🎉 YOU WON!
+        </div>
+
+        <!-- Trophy -->
+        <div class="trophy">
+            🏆
+        </div>
+
+        <!-- Heading -->
+        <h1>Congratulations!</h1>
+
+        <p class="subtitle">
+            You guessed the correct number.
+        </p>
+
+        <!-- Correct Number -->
+        <div class="number-card">
+
+            <p>The Correct Number Was</p>
+
+            <h2 id="correctNumber">25</h2>
+
+        </div>
+
+        <!-- Statistics -->
+        <div class="stats">
+
+            <div class="stat-box">
+
+                <i class="fa-solid fa-heart"></i>
+
+                <p>Attempts Used</p>
+
+                <h3 id="attemptsUsed">4</h3>
+
+            </div>
+
+            <div class="stat-box">
+
+                <i class="fa-solid fa-clock"></i>
+
+                <p>Time Taken</p>
+
+                <h3 id="timeTaken">00:42</h3>
+
+            </div>
+
+        </div>
+
+        <!-- Buttons -->
+        <div class="buttons">
+
+            <button class="play-btn" onclick="playAgain()">
+
+                <i class="fa-solid fa-rotate-right"></i>
+
+                Play Again
+
+            </button>
+
+            <button class="home-btn" onclick="goHome()">
+
+                <i class="fa-solid fa-house"></i>
+
+                Home
+
+            </button>
+
+        </div>
+
+    </div>
+<script type="module" src="winner.js"></script>
+<!-- <script src="internet.js"></script> -->
+    <!-- <script src="winner.js"></script> -->
+<script src="audio.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+</body>
+</html>

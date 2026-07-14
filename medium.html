@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Easy Level</title>
+
+    <link rel="stylesheet" href="medium.css">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    
+<!-- Top Bar -->
+    <div class="top-bar">
+        <a href="difficulty.html" id="back">⬅️</a>
+        <div class="difficulty">
+            
+            😐MEDIUM
+        </div>
+
+        <div class="icons">
+            <i class="fas fa-music"></i>
+            <!-- <i class="fas fa-bars"></i> -->
+        </div>
+
+    </div>
+<div class="container">
+
+    
+
+    <!-- Stats -->
+    <div class="stats">
+
+        <div class="card">
+            <p>Attempts Left</p>
+            <h2 id="attempts">❤️ 7</h2>
+        </div>
+
+        <div class="card">
+            <p>Time Taken</p>
+            <h2 id="timeTaken">⏱️ 00:00</h2>
+        </div>
+
+    </div>
+
+    <!-- Instruction -->
+    <div class="instruction">
+
+        <p>I have selected a number between</p>
+
+        <h1>1 and 100</h1>
+
+    </div>
+
+    <!-- Guess Input -->
+    <div class="input-box">
+
+        <input
+            type="number"
+            id="guessInput"
+            placeholder="Enter your guess"
+            min="1"
+            max="100"
+            inputmode="numeric"
+            enterkeyhint="done">
+
+    </div>
+    <p id="errorMessage" class="error-message"></p>
+    <!-- Guess Button -->
+    <button class="guess-btn" onclick="checkGuess()">
+        GUESS
+    </button>
+
+    <!-- Hint Card -->
+    <div id="hint-card" class="hide">
+
+        <div id="hint-emoji">🚀</div>
+
+        <h2 id="hint-title">Too Low!</h2>
+
+        <p id="hint-message">
+            Try a higher number
+        </p>
+
+        <div class="hint-box">
+
+            💡 <strong>Hint</strong>
+
+            <br><br>
+
+            <span id="hint-text">
+                The number is greater than 45
+            </span>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script type="module" src="firebase.js"></script>
+<script src="audio.js"></script>
+<script type="module" src="medium.js"></script>
+<script src="offline.html"></script>
+</body>
+</html>

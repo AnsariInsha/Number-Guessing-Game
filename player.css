@@ -1,0 +1,322 @@
+/* ==========================
+   GLOBAL
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    padding:20px;
+
+    background:url("../ChatGPT Image Jul 3, 2026, 08_08_00 PM.png") center/cover no-repeat;
+}
+
+/* ==========================
+   CONTAINER
+========================== */
+
+.container{
+
+    width:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+}
+
+/* ==========================
+   CARD
+========================== */
+
+.card{
+
+    width:min(420px,100%);
+
+    background:rgba(255,255,255,.15);
+
+    backdrop-filter:blur(14px);
+    -webkit-backdrop-filter:blur(14px);
+
+    border:2px solid rgba(255,255,255,.2);
+
+    border-radius:25px;
+
+    padding:40px 30px;
+
+    text-align:center;
+
+    box-shadow:0 10px 35px rgba(0,0,0,.35);
+
+    animation:fadeUp .8s ease;
+}
+
+/* ==========================
+   AVATAR
+========================== */
+
+.avatar{
+
+    width:110px;
+    height:110px;
+
+    margin:auto;
+
+    border-radius:50%;
+
+    background:linear-gradient(135deg,#4facfe,#00f2fe);
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    box-shadow:0 0 25px rgba(79,172,254,.6);
+}
+
+.avatar i{
+
+    color:white;
+    font-size:48px;
+
+}
+
+/* ==========================
+   TEXT
+========================== */
+
+.card h1{
+
+    margin-top:25px;
+
+    color:white;
+
+    font-size:2rem;
+
+}
+
+.subtitle{
+
+    margin-top:10px;
+
+    color:#f5f5f5;
+
+    line-height:1.6;
+
+}
+
+/* ==========================
+   INPUT
+========================== */
+
+#playerName{
+
+    width:100%;
+
+    margin-top:30px;
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:12px;
+
+    outline:none;
+
+    font-size:17px;
+
+    background:rgba(255,255,255,.9);
+
+    transition:.3s;
+
+}
+
+#playerName:focus{
+
+    transform:scale(1.02);
+
+    box-shadow:0 0 15px rgba(255,255,255,.5);
+
+}
+
+/* ==========================
+   SAVE BUTTON
+========================== */
+
+#saveBtn{
+
+    width:100%;
+
+    margin-top:22px;
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:#00C853;
+
+    color:white;
+
+    font-size:18px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+#saveBtn:hover{
+
+    background:#00B248;
+
+    transform:translateY(-3px);
+
+    box-shadow:0 10px 20px rgba(0,200,83,.4);
+
+}
+
+#saveBtn:active{
+
+    transform:scale(.97);
+
+}
+
+/* ==========================
+   BACK BUTTON
+========================== */
+
+.backBtn{
+
+    margin-top:20px;
+
+    display:inline-block;
+
+    text-decoration:none;
+
+    color:white;
+
+    font-weight:bold;
+
+    transition:.3s;
+
+}
+
+.backBtn:hover{
+
+    color:#FFD54F;
+
+}
+
+/* ==========================
+   ANIMATION
+========================== */
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* ==========================
+   RESPONSIVE
+========================== */
+
+@media(max-width:768px){
+
+    .card{
+
+        padding:35px 25px;
+
+    }
+
+    .avatar{
+
+        width:90px;
+        height:90px;
+
+    }
+
+    .avatar i{
+
+        font-size:40px;
+
+    }
+
+    .card h1{
+
+        font-size:1.7rem;
+
+    }
+
+}
+
+@media(max-width:480px){
+
+    .card{
+
+        padding:30px 20px;
+
+        border-radius:18px;
+
+    }
+
+    .card h1{
+
+        font-size:1.5rem;
+
+    }
+
+    .subtitle{
+
+        font-size:14px;
+
+    }
+
+    #playerName{
+
+        font-size:16px;
+
+        padding:14px;
+
+    }
+
+    #saveBtn{
+
+        font-size:16px;
+
+        padding:14px;
+
+    }
+
+}
+#message{
+    color: #f5f5f5;
+    font-size: 15px;
+}

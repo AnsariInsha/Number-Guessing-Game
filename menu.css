@@ -1,0 +1,209 @@
+/* ==========================
+   SIDEBAR
+========================== */
+
+#sidebar{
+
+    position:fixed;
+
+    top:0;
+    left:-320px;
+
+    width:300px;
+    height:100vh;
+
+    background:linear-gradient(180deg,#0F172A,#1E293B);
+
+    transition:.45s ease;
+
+    z-index:2000;
+
+    box-shadow:5px 0 25px rgba(0,0,0,.45);
+
+    padding:30px;
+}
+
+#sidebar.active{
+
+    left:0;
+
+}
+
+#close-btn{
+
+    position:absolute;
+
+    right:20px;
+    top:20px;
+
+    color:white;
+
+    font-size:28px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+#close-btn:hover{
+
+    transform:rotate(90deg);
+
+}
+
+#profile{
+
+    margin-top:35px;
+
+    text-align:center;
+
+}
+
+#avatar{
+
+    width:90px;
+    height:90px;
+
+    border-radius:50%;
+
+    background:#3B82F6;
+
+    display:flex;
+
+    justify-content:center;
+    align-items:center;
+
+    margin:auto;
+
+    font-size:38px;
+
+    color:white;
+
+    box-shadow:0 0 20px rgba(59,130,246,.6);
+
+}
+
+#profile h3{
+
+    margin-top:15px;
+
+    color:white;
+
+}
+
+#profile p{
+
+    color:#CBD5E1;
+
+    margin-top:8px;
+
+}
+
+#sidebar hr{
+
+    border:none;
+
+    height:1px;
+
+    background:rgba(255,255,255,.2);
+
+    margin:30px 0;
+
+}
+
+#sidebar ul{
+
+    list-style:none;
+
+}
+
+#sidebar li{
+
+    margin:12px 0;
+
+}
+
+#sidebar a{
+
+    color:white;
+
+    text-decoration:none;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:18px;
+
+    padding:14px 18px;
+
+    border-radius:14px;
+
+    transition:.3s;
+
+}
+
+#sidebar a i{
+
+    width:25px;
+
+    text-align:center;
+
+}
+
+#sidebar a:hover{
+
+    background:#2563EB;
+
+    transform:translateX(10px);
+
+}
+
+#version{
+
+    position:absolute;
+
+    bottom:25px;
+
+    left:0;
+
+    width:100%;
+
+    text-align:center;
+
+    color:#94A3B8;
+
+    font-size:14px;
+
+}
+
+#overlay{
+
+    position:fixed;
+
+    inset:0;
+
+    background:rgba(0,0,0,.55);
+
+    opacity:0;
+
+    visibility:hidden;
+
+    transition:.3s;
+
+    z-index:1500;
+
+}
+
+#overlay.active{
+
+    opacity:1;
+
+    visibility:visible;
+
+}
+#welcome{
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+}

@@ -1,0 +1,223 @@
+html,
+body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+}
+
+#hero {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    background-image: url("ChatGPT Image Jul 3, 2026, 08_08_00 PM.png");
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+#hero-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    object-fit: cover;
+    z-index: 1;
+}
+#choose,
+#diff{
+    position: absolute;
+    z-index: 2;
+    color: white;
+}
+
+#choose{
+    position: absolute;
+    top: 90px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 27px;   /* Reduce from 28px */
+    font-weight: bold;
+    color: white;
+    white-space: nowrap;
+    margin: 0;
+    text-shadow: 0 0 10px #8a2be2;
+    text-shadow: 0 0 8px rgba(255,255,255,0.8),
+                 0 0 15px #6a5cff,
+                 0 0 25px #6a5cff;
+    
+}
+
+#diff{
+    position: absolute;
+    top: 120px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: #c5c5c5;
+    font-size: 18px;
+    white-space: nowrap;
+    text-shadow: 0 0 5px rgba(255,255,255,0.3);
+   
+}
+#back{
+
+    position: absolute;
+    top: 25px;
+    left: 20px;
+    font-size: 28px;
+    color: white;
+    text-decoration: none;
+    z-index: 100;
+
+    color: white;
+    text-shadow: 0 0 5px white,
+                 0 0 10px #7c4dff,
+                 0 0 20px #7c4dff;
+
+}
+/* Difficulty Cards Container */
+
+.levels{
+   
+    position: absolute;
+    top: 200px;      /* ↓ Push cards below the title */
+    left: 50%;
+    transform: translateX(-50%);
+
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+
+}
+
+/* Card */
+
+.level{
+    width: 85%;
+    max-width: 320px;
+    height: 95px;
+
+    padding: 0 18px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+
+    border-radius:22px;
+    cursor:pointer;
+
+    backdrop-filter:blur(10px);
+
+    transition:.3s ease;
+
+    box-shadow:0 10px 20px rgba(0,0,0,.35);
+}
+
+.level:hover{
+    transform:translateY(-5px) scale(1.02);
+}
+
+/* Left Side */
+
+.left{
+    display:flex;
+    align-items:center;
+    gap:18px;
+}
+
+/* Emoji */
+
+.emoji{
+    font-size:40px;
+}
+
+/* Heading */
+
+.details h2{
+    margin:0;
+    color:white;
+    font-size:26px;
+    font-weight:bold;
+    font-family:Arial, Helvetica, sans-serif;
+    letter-spacing:1px;
+}
+
+/* Text */
+
+.details p{
+    margin:4px 0;
+    color:#d7d7d7;
+    font-size:15px;
+    font-family:Arial, Helvetica, sans-serif;
+}
+.details{
+    text-decoration: none;
+}
+/* Highlight */
+
+.details span{
+    font-weight:bold;
+}
+
+/* Target */
+
+.target{
+    
+    font-size: 42px;
+    margin-left: 15px;
+    flex-shrink: 0;
+}
+
+/* ========================= */
+/* EASY */
+/* ========================= */
+
+.easy{
+    background:linear-gradient(90deg,#155d26,#0d3f18);
+    border:2px solid #37ff74;
+
+    box-shadow:
+        0 0 20px rgba(55,255,116,.4),
+        inset 0 0 15px rgba(255,255,255,.08);
+}
+
+.easy span{
+    color:#7dff59;
+}
+
+/* ========================= */
+/* MEDIUM */
+/* ========================= */
+
+.medium{
+    background:linear-gradient(90deg,#7a5600,#5d3f00);
+    border:2px solid #ffbf00;
+
+    box-shadow:
+        0 0 20px rgba(255,191,0,.35),
+        inset 0 0 15px rgba(255,255,255,.08);
+}
+
+.medium span{
+    color:#ffd95e;
+}
+
+/* ========================= */
+/* HARD */
+/* ========================= */
+
+.hard{
+    background:linear-gradient(90deg,#7b1124,#510916);
+    border:2px solid #ff5252;
+
+    box-shadow:
+        0 0 20px rgba(255,82,82,.35),
+        inset 0 0 15px rgba(255,255,255,.08);
+}
+
+.hard span{
+    color:#ff8a8a;
+}

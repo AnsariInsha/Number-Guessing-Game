@@ -1,0 +1,457 @@
+/* ===========================
+   RESET
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+/* ===========================
+   BODY
+=========================== */
+
+body{
+
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    padding:20px;
+
+    background:url("ChatGPT Image Jul 3, 2026, 08_08_00 PM.png") center/cover no-repeat;
+}
+
+/* ===========================
+   GAME OVER CARD
+=========================== */
+
+.gameover-card{
+
+    width:100%;
+    max-width:420px;
+
+    padding:30px 25px;
+
+    border-radius:25px;
+
+    background:rgba(20,15,70,.55);
+
+    backdrop-filter:blur(12px);
+
+    box-shadow:0 15px 40px rgba(0,0,0,.45);
+
+    border:2px solid rgba(255,255,255,.08);
+
+    text-align:center;
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+/* ===========================
+   RIBBON
+=========================== */
+
+.ribbon{
+
+    display:inline-block;
+
+    background:linear-gradient(to right,#ff4b5c,#d6001c);
+
+    color:white;
+
+    font-size:18px;
+
+    font-weight:bold;
+
+    padding:10px 30px;
+
+    border-radius:40px;
+
+    margin-bottom:25px;
+
+    letter-spacing:1px;
+
+    box-shadow:0 5px 15px rgba(255,0,0,.35);
+
+}
+
+/* ===========================
+   HEADING
+=========================== */
+
+.gameover-card h1{
+
+    color:white;
+
+    font-size:42px;
+
+    line-height:1.2;
+
+    margin-bottom:18px;
+
+}
+
+.subtitle{
+
+    color:#ddd;
+
+    font-size:18px;
+
+}
+
+.number{
+
+    margin-top:8px;
+
+    color:#FFD700;
+
+    font-size:60px;
+
+    font-weight:bold;
+
+}
+
+/* ===========================
+   EMOJI
+=========================== */
+
+.emoji{
+
+    font-size:90px;
+
+    margin:25px 0;
+
+    animation:bounce 2s infinite;
+
+}
+
+@keyframes bounce{
+
+    0%{transform:translateY(0);}
+    50%{transform:translateY(-12px);}
+    100%{transform:translateY(0);}
+
+}
+
+/* ===========================
+   STATS
+=========================== */
+
+.stats{
+
+    display:flex;
+
+    gap:15px;
+
+    margin:20px 0 30px;
+
+}
+
+.stat-box{
+
+    flex:1;
+
+    background:rgba(255,255,255,.08);
+
+    border-radius:18px;
+
+    padding:18px 10px;
+
+}
+
+.stat-box p{
+
+    color:#ccc;
+
+    font-size:14px;
+
+    margin-bottom:10px;
+
+}
+
+.stat-box h3{
+
+    color:white;
+
+    font-size:28px;
+
+}
+
+/* ===========================
+   BUTTONS
+=========================== */
+
+.buttons{
+
+    display:flex;
+
+    gap:15px;
+
+}
+
+.buttons button{
+
+    flex:1;
+
+    height:58px;
+
+    border:none;
+
+    border-radius:16px;
+
+    color:white;
+
+    font-size:17px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.25s;
+
+}
+
+.buttons button i{
+
+    margin-right:8px;
+
+}
+
+.retry-btn{
+
+    background:linear-gradient(to right,#ff512f,#dd2476);
+    padding: 20px;
+    font-size: 20px;
+
+}
+
+.level-btn{
+
+    background:linear-gradient(to right,#4b00ff,#8a2be2);
+    padding: 20px;
+    font-size: 20px;
+
+
+}
+
+.buttons button:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:0 10px 20px rgba(0,0,0,.35);
+
+}
+
+.buttons button:active{
+
+    transform:scale(.96);
+
+}
+
+/* ===========================
+   TABLET
+=========================== */
+
+@media(max-width:768px){
+
+    .gameover-card{
+
+        max-width:460px;
+
+    }
+
+}
+
+/* ===========================
+   MOBILE
+=========================== */
+
+@media(max-width:480px){
+
+    .gameover-card{
+
+        padding:22px 18px;
+
+    }
+
+    .ribbon{
+
+        font-size:15px;
+
+        padding:8px 20px;
+
+    }
+
+    .gameover-card h1{
+
+        font-size:34px;
+
+    }
+
+    .subtitle{
+
+        font-size:16px;
+
+    }
+
+    .number{
+
+        font-size:50px;
+
+    }
+
+    .emoji{
+
+        font-size:75px;
+
+    }
+
+    .stat-box{
+
+        padding:14px 8px;
+
+    }
+
+    .stat-box h3{
+
+        font-size:22px;
+
+    }
+
+    .buttons{
+
+        flex-direction:column;
+
+    }
+
+    .buttons button{
+
+        height:54px;
+
+        font-size:16px;
+
+    }
+
+}
+
+/* ===========================
+   VERY SMALL PHONES
+=========================== */
+@media (min-width:361px) and (max-width:480px){
+
+    body{
+        padding:20px;
+    }
+
+    .gameover-card{
+        padding:25px 18px;
+    }
+
+    .ribbon{
+        font-size:15px;
+    }
+
+    .gameover-card h1{
+        font-size:34px;
+    }
+
+    .number{
+        font-size:50px;
+    }
+
+    .emoji{
+        font-size:75px;
+    }
+
+    .stat-box p{
+        font-size:13px;
+    }
+
+    .stat-box h3{
+        font-size:22px;
+    }
+
+    .buttons{
+        flex-direction:column;
+    }
+
+    .buttons button{
+        height:52px;
+        font-size:16px;
+    }
+
+}
+
+@media(max-width:360px){
+
+    .gameover-card h1{
+
+        font-size:28px;
+
+    }
+
+    .number{
+
+        font-size:42px;
+
+    }
+
+    .emoji{
+
+        font-size:65px;
+
+    }
+
+    .stat-box h3{
+
+        font-size:18px;
+
+    }
+
+    .buttons button{
+
+        font-size:15px;
+
+    }
+
+}
+@media (min-width:481px) and (max-width:768px){
+
+    .gameover-card{
+        max-width:480px;
+        padding:30px;
+    }
+
+    .gameover-card h1{
+        font-size:40px;
+    }
+
+    .number{
+        font-size:58px;
+    }
+
+    .emoji{
+        font-size:85px;
+    }
+
+    .buttons button{
+        height:56px;
+        font-size:17px;
+    }
+
+}
+@media (min-width:769px){
+
+    .gameover-card{
+        max-width:430px;
+    }
+
+}
